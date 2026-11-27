@@ -181,6 +181,6 @@ Mein Zahlenspiel ist jetzt besser. Wenn man etwas Falsches tippt zum Beispiel ei
 - [ ] Prüfe alle Benutzereingaben mit TryParse damit das Programm bei falschen Eingaben nicht abstürzt.
 
 ## Zusammenfassung Heute
-
+Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getrennt mit Monat, Name und Betrag in eigene Listen eingibt. Alle Einträge werden in daten.txt gespeichert und beim Start wieder geladen. Man kann sich den Kontostand oder eine Monatsübersicht anzeigen lassen, und falsche Eingaben muss man wiederholen.
 
 
