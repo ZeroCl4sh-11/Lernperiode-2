@@ -166,6 +166,13 @@ Heute habe ich mich an ein neues Ziel gewendet ich möchte jede Woche so kleine 
 - [ ] Ausgaben nach Kategorien sortieren
 - [ ] Eine TryParse-Schleife löschen und ohne Hilfe neu schreiben
 - [ ] Einnahme und Ausgabe in zwei getrennte Menüpunkte aufteilen
+
+
+# Hausaufgaben
 - [ ] Mein Mini Projekt fertig machen
+
+
+# Zusammenfassung
+Mein Zahlenspiel ist jetzt besser. Wenn man etwas Falsches tippt zum Beispiel einen Buchstaben sagt das Programm einfach, dass es keine Zahl ist und stürzt nicht ab. Das Spiel merkt sich wie oft man geraten hat. Am Ende sagt es dir wie viele Versuche du gebraucht hast.
 
 
