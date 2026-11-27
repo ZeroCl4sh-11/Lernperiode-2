@@ -1,9 +1,10 @@
 ﻿int auswahl = 0;
+List<int> einnahmenMonate = new List<int>();
 List<string> einnahmenNamen = new List<string>();
 List<double> einnahmenBeträge = new List<double>();
+List<int> ausgabenMonate = new List<int>();
 List<string> ausgabenNamen = new List<string>();
 List<double> ausgabenBeträge = new List<double>();
-List<int> monate = new List<int>();
 string[] monatsNamen = { "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember" };
 string dateiPfad = "daten.txt";
 
@@ -16,45 +17,51 @@ if (File.Exists(dateiPfad))
     {
         string[] teile = zeile.Split(';');
 
-        if (teile.Length == 5)
+        if (teile.Length == 4 && teile[0] == "E")
         {
-            monate.Add(int.Parse(teile[0]));
-            einnahmenNamen.Add(teile[1]);
-            einnahmenBeträge.Add(double.Parse(teile[2]));
-            ausgabenNamen.Add(teile[3]);
-            ausgabenBeträge.Add(double.Parse(teile[4]));
+            einnahmenMonate.Add(int.Parse(teile[1]));
+            einnahmenNamen.Add(teile[2]);
+            einnahmenBeträge.Add(double.Parse(teile[3]));
+        }
+
+        if (teile.Length == 4 && teile[0] == "A")
+        {
+            ausgabenMonate.Add(int.Parse(teile[1]));
+            ausgabenNamen.Add(teile[2]);
+            ausgabenBeträge.Add(double.Parse(teile[3]));
         }
     }
 
-    Console.WriteLine(monate.Count + " Einträge geladen.\n");
+    Console.WriteLine(zeilen.Length + " Einträge geladen.\n");
 }
 
-while (auswahl != 4)
+while (auswahl != 5)
 {
     Console.WriteLine("================================");
     Console.WriteLine("   MEIN KONTOSTANDRECHNER");
     Console.WriteLine("================================");
-    Console.WriteLine("1 - Einnahmen und Ausgaben eingeben");
-    Console.WriteLine("2 - Kontostand anzeigen");
-    Console.WriteLine("3 - Monatsübersicht anzeigen");
-    Console.WriteLine("4 - Beenden\n");
+    Console.WriteLine("1 - Einnahme eingeben");
+    Console.WriteLine("2 - Ausgabe eingeben");
+    Console.WriteLine("3 - Kontostand anzeigen");
+    Console.WriteLine("4 - Monatsübersicht anzeigen");
+    Console.WriteLine("5 - Beenden\n");
     Console.WriteLine("Bitte wähle eine Option:");
 
-    while (!int.TryParse(Console.ReadLine(), out auswahl) || auswahl < 1 || auswahl > 4)
+    while (!int.TryParse(Console.ReadLine(), out auswahl) || auswahl < 1 || auswahl > 5)
     {
-        Console.WriteLine("Ungültig! Bitte gib eine Zahl von 1 bis 4 ein:");
+        Console.WriteLine("Ungültig! Bitte gib eine Zahl von 1 bis 5 ein:");
     }
 
     switch (auswahl)
     {
         case 1:
             Console.WriteLine("Für welchen Monat? (1-12)");
-            int monat;
-            while (!int.TryParse(Console.ReadLine(), out monat) || monat < 1 || monat > 12)
+            int monatE;
+            while (!int.TryParse(Console.ReadLine(), out monatE) || monatE < 1 || monatE > 12)
             {
                 Console.WriteLine("Ungültig! Bitte gib einen Monat von 1 bis 12 ein:");
             }
-            monate.Add(monat);
+            einnahmenMonate.Add(monatE);
 
             Console.WriteLine("Wie heisst deine Einnahme?");
             string nameEinnahme = Console.ReadLine().Replace(";", ",");
@@ -68,6 +75,20 @@ while (auswahl != 4)
             }
             einnahmenBeträge.Add(einnahme);
 
+            File.AppendAllText(dateiPfad, "E;" + monatE + ";" + nameEinnahme + ";" + einnahme + Environment.NewLine);
+
+            Console.WriteLine("Gespeichert für " + monatsNamen[monatE - 1] + "!");
+            break;
+
+        case 2:
+            Console.WriteLine("Für welchen Monat? (1-12)");
+            int monatA;
+            while (!int.TryParse(Console.ReadLine(), out monatA) || monatA < 1 || monatA > 12)
+            {
+                Console.WriteLine("Ungültig! Bitte gib einen Monat von 1 bis 12 ein:");
+            }
+            ausgabenMonate.Add(monatA);
+
             Console.WriteLine("Wie heisst deine Ausgabe?");
             string nameAusgabe = Console.ReadLine().Replace(";", ",");
             ausgabenNamen.Add(nameAusgabe);
@@ -80,14 +101,12 @@ while (auswahl != 4)
             }
             ausgabenBeträge.Add(ausgabe);
 
-            
-            string neueZeile = monat + ";" + nameEinnahme + ";" + einnahme + ";" + nameAusgabe + ";" + ausgabe;
-            File.AppendAllText(dateiPfad, neueZeile + Environment.NewLine);
+            File.AppendAllText(dateiPfad, "A;" + monatA + ";" + nameAusgabe + ";" + ausgabe + Environment.NewLine);
 
-            Console.WriteLine("Gespeichert für " + monatsNamen[monat - 1] + "!");
+            Console.WriteLine("Gespeichert für " + monatsNamen[monatA - 1] + "!");
             break;
 
-        case 2:
+        case 3:
             Console.WriteLine("Kontostand anzeigen");
 
             double summeEinnahmen = einnahmenBeträge.Sum();
@@ -96,7 +115,7 @@ while (auswahl != 4)
             Console.WriteLine(kontostand.ToString("F2") + " CHF");
             break;
 
-        case 3:
+        case 4:
             Console.WriteLine("Welchen Monat willst du sehen? (1-12)");
             int gewählterMonat;
             while (!int.TryParse(Console.ReadLine(), out gewählterMonat) || gewählterMonat < 1 || gewählterMonat > 12)
@@ -116,7 +135,7 @@ while (auswahl != 4)
             Console.WriteLine("Einnahmen:");
             for (int i = 0; i < einnahmenNamen.Count; i++)
             {
-                if (monate[i] == gewählterMonat)
+                if (einnahmenMonate[i] == gewählterMonat)
                 {
                     Console.WriteLine("  + " + einnahmenNamen[i] + ": " + einnahmenBeträge[i].ToString("F2") + " CHF");
                     einnahmenMonat = einnahmenMonat + einnahmenBeträge[i];
@@ -131,7 +150,7 @@ while (auswahl != 4)
             Console.WriteLine("Ausgaben:");
             for (int i = 0; i < ausgabenNamen.Count; i++)
             {
-                if (monate[i] == gewählterMonat)
+                if (ausgabenMonate[i] == gewählterMonat)
                 {
                     Console.WriteLine("  - " + ausgabenNamen[i] + ": " + ausgabenBeträge[i].ToString("F2") + " CHF");
                     ausgabenMonat = ausgabenMonat + ausgabenBeträge[i];
@@ -167,9 +186,8 @@ while (auswahl != 4)
             }
             break;
 
-        case 4:
+        case 5:
             Console.WriteLine("Programm wird beendet.");
             break;
     }
 }
-
