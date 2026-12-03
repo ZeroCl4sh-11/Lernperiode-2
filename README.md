@@ -163,10 +163,10 @@ Wenn jemand ein ; im Namen eingibt, geht die Zeile kaputt. Deshalb ersetze ich
 
 Heute habe ich mich an ein neues Ziel gewendet ich möchte jede Woche so kleine Mini Projekte machen damit ich mehr lerne das was wir lernen und anzuwenden und damit ich auch Ende Jahr eine Grosse Sammlung an Projekten habe. Die READMe.me habe ich auf einem Separaten Repository gemacht die als Mini-Projekte gekennzeichnet ist. Ich verschiebe die Arbeitspakete für nächstes Mal und mache 1 für Hausaufgaben Ich habe mich noch mit Methoden befasst ich habe ein Youtube Video geschaut : https://www.youtube.com/watch?v=IPpEefuFiVM
 
-- [ ] Ausgaben nach Kategorien sortieren
+- [x] Ausgaben nach Kategorien sortieren
 - [x] Eine TryParse-Schleife löschen und ohne Hilfe neu schreiben
-- [ ] Einnahme und Ausgabe in zwei getrennte Menüpunkte aufteilen
-- [ ] Erstelle Listen für Einnahmen und Ausgaben die jeweils den Monat den Namen und den Betrag speichern.
+- [x] Einnahme und Ausgabe in zwei getrennte Menüpunkte aufteilen
+- [x] Erstelle Listen für Einnahmen und Ausgaben die jeweils den Monat den Namen und den Betrag speichern.
 
 # Hausaufgaben
 - [x] Mein Mini Projekt fertig machen
@@ -176,11 +176,19 @@ Heute habe ich mich an ein neues Ziel gewendet ich möchte jede Woche so kleine 
 Mein Zahlenspiel ist jetzt besser. Wenn man etwas Falsches tippt zum Beispiel einen Buchstaben sagt das Programm einfach, dass es keine Zahl ist und stürzt nicht ab. Das Spiel merkt sich wie oft man geraten hat. Am Ende sagt es dir wie viele Versuche du gebraucht hast.
 
 # Nächstes Mal 
-- [ ] Neues Mini-Projekt Anfangen
-- [ ] Ausgaben nach Kategorien sortieren
+
+- [ ] Mein Projekt prüfen und schauen das ich fertig werde.
+      Damit kann ich ein grösseres Mini Projekt starten
 - [ ] Prüfe alle Benutzereingaben mit TryParse damit das Programm bei falschen Eingaben nicht abstürzt.
 
 ## Zusammenfassung Heute
 Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getrennt mit Monat, Name und Betrag in eigene Listen eingibt. Alle Einträge werden in daten.txt gespeichert und beim Start wieder geladen. Man kann sich den Kontostand oder eine Monatsübersicht anzeigen lassen, und falsche Eingaben muss man wiederholen.
 
 
+## Hausaufgabe
+- [x] Neues Mini-Projekt Anfangen
+- [x] Jahr hinzufügen
+
+
+# Zusammenfassung
+Ich habe an meinem Programm die Jahre hinzugefügt also das man eingeben kann wann die Ausgaben oder Einnahmen sind
