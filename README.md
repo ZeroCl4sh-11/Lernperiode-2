@@ -191,4 +191,4 @@ Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getre
 
 
 # Zusammenfassung
-Ich habe an meinem Programm die Jahre hinzugefügt also das man eingeben kann wann die Ausgaben oder Einnahmen sind
+Ich habe an meinem Programm die Jahre hinzugefügt also das man eingeben kann wann die Ausgaben oder Einnahmen sind. Als Mini Projekt mache ich ein Hausaufgaben Planer damit ich meine hausaufgaben planen kann weil ich nicht gut im Zeitmanagement bin mit den Prüfungen und Hausaufgaben.
