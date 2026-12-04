@@ -6,10 +6,7 @@
 - [x] Rate-Logik programmieren
 
 ### Zusammenfassung
-Heute habe ich mit C# ein Zahlratespiel programmiert. Ich habe gelernt, wie man eine
-zufällige Zahl erstellt und prüft, ob die geratene Zahl zu hoch oder zu tief ist. Mit einer
-while-Schleife kann man so lange raten, bis die richtige Zahl gefunden wurde. Ich habe
-länger gebraucht als geplant, weil ich einige Fehler im Code beheben musste.
+Heute habe ich mit C# ein Zahlratespiel programmiert. Ich habe gelernt, wie man eine zufällige Zahl erstellt und prüft, ob die geratene Zahl zu hoch oder zu tief ist. Mit einer while-Schleife kann man so lange raten, bis die richtige Zahl gefunden wurde. Ich habe länger gebraucht als geplant, weil ich einige Fehler im Code beheben musste.
 
 ### Nächstes Mal
 - [x] Projektidee auswählen und Funktionen festlegen
@@ -17,15 +14,14 @@ länger gebraucht als geplant, weil ich einige Fehler im Code beheben musste.
 - [x] Grundgerüst in C# programmieren
 - [x] Erste Funktionen testen und Fehler beheben
 
-Diese Punkte habe ich allgemein gehalten, weil ich mich zu diesem Zeitpunkt noch
-nicht für ein Projekt entschieden hatte.
+Diese Punkte habe ich allgemein gehalten, weil ich mich zu diesem Zeitpunkt noch nicht für ein Projekt entschieden hatte.
 
+---
 
 # Projektauftrag: Einnahmen- und Ausgabenmanager
 
 ## Projektidee
-Ich möchte mit C# ein Programm machen mit dem man seine Einnahmen und Ausgaben
-verwalten kann. So sieht man wie viel Geld man hat und wofür man es ausgibt.
+Ich möchte mit C# ein Programm entwickeln, mit dem man seine Einnahmen und Ausgaben verwalten kann. So sieht man, wie viel Geld man hat und wofür man es ausgibt.
 
 ## Funktionen
 - [x] Einnahmen und Ausgaben eintragen
@@ -39,35 +35,24 @@ verwalten kann. So sieht man wie viel Geld man hat und wofür man es ausgibt.
 
 ## 23.10.2026
 ### Zusammenfassung
-Heute habe ich an meinem C#-Kontostandrechner gearbeitet. Ich habe ein Menü erstellt,
-in dem man Einnahmen und Ausgaben eingeben kann. Ausserdem habe ich gelernt, wie man
-Benutzereingaben speichert und mit double Kommazahlen berechnet.
+Heute habe ich an meinem C#-Kontostandrechner gearbeitet. Ich habe ein Menü erstellt, in dem man Einnahmen und Ausgaben eingeben kann. Ausserdem habe ich gelernt, wie man Benutzereingaben speichert und mit `double` Kommazahlen berechnet.
 
 ### Hausaufgabe
-- [x] Eine while-Schleife einbauen, damit das Menü nach jeder Auswahl wieder angezeigt
-      wird und das Programm bei Auswahl 4 beendet wird.
+- [x] Eine while-Schleife einbauen, damit das Menü nach jeder Auswahl wieder angezeigt wird und das Programm bei Auswahl 4 beendet wird.
 
 ### Arbeitspakete für nächstes Mal
-- [x] Die Variablen für Einnahmen, Ausgaben und Kontostand so anpassen, dass die
-      eingegebenen Werte gespeichert bleiben und bei Auswahl 2 angezeigt werden.
-- [x] Bei Auswahl 3 die Einnahmen, Ausgaben und den verbleibenden Kontostand
-      übersichtlich ausgeben (als Monatsansicht).
-- [x] Prüfen, ob die Benutzereingaben gültig sind, Kommazahlen mit double ermöglichen
-      und verschiedene Eingaben testen.
+- [x] Die Variablen für Einnahmen, Ausgaben und Kontostand so anpassen, dass die eingegebenen Werte gespeichert bleiben und bei Auswahl 2 angezeigt werden.
+- [x] Bei Auswahl 3 die Einnahmen, Ausgaben und den verbleibenden Kontostand übersichtlich ausgeben (als Monatsansicht).
+- [x] Prüfen, ob die Benutzereingaben gültig sind, Kommazahlen mit double ermöglichen und verschiedene Eingaben testen.
 
 ### Zusammenfassung Hausaufgabe
-Ich habe einen Kontostandrechner in C# mit einem Menü und einem switch geschrieben.
-Als Hausaufgabe habe ich eine while-Schleife eingebaut. Dafür habe ich die Variable
-auswahl ganz oben mit 0 erstellt und das Menü und den switch in while (auswahl != 4)
-gesetzt. So erscheint das Menü nach jeder Auswahl wieder, und bei 4 wird das Programm
-beendet.
+Ich habe einen Kontostandrechner in C# mit einem Menü und einem `switch` geschrieben. Als Hausaufgabe habe ich eine while-Schleife eingebaut. Dafür habe ich die Variable `auswahl` ganz oben mit `0` erstellt und das Menü und den `switch` in `while (auswahl != 4)` gesetzt. So erscheint das Menü nach jeder Auswahl wieder, und bei `4` wird das Programm beendet.
+
+---
 
 ## 30.10.2026
 ### Zusammenfassung
-Heute habe ich an meinem Kontostandrechner in C# gearbeitet. Ich habe mithilfe von
-Listen mehrere Einträge gespeichert. Damit habe ich den Kontostand bei Option 2 und
-eine Monatsübersicht mit for-Schleife und if bei Option 3 programmiert. Ausserdem habe
-ich Fehlermeldungen behoben und angefangen, Benutzereingaben mit TryParse zu prüfen.
+Heute habe ich an meinem Kontostandrechner in C# gearbeitet. Ich habe mithilfe von Listen mehrere Einträge gespeichert. Damit habe ich den Kontostand bei Option 2 und eine Monatsübersicht mit for-Schleife und if bei Option 3 programmiert. Ausserdem habe ich Fehlermeldungen behoben und angefangen, Benutzereingaben mit TryParse zu prüfen.
 
 ### Nächstes Mal
 - [x] Statt „Monat 1“ den Monatsnamen anzeigen, wie zum Beispiel „Januar“
@@ -78,18 +63,12 @@ ich Fehlermeldungen behoben und angefangen, Benutzereingaben mit TryParse zu pr�
 
 ## 06.11.2026
 ### Zusammenfassung
-In dieser Sitzung habe ich an meinem Kontostandrechner in C# gearbeitet. Zuerst habe
-ich mit einem Array den Monatsnamen statt der Zahl angezeigt. Weil Arrays bei 0
-anfangen, musste ich [monat - 1] schreiben.
+In dieser Sitzung habe ich an meinem Kontostandrechner in C# gearbeitet. Zuerst habe ich mit einem Array den Monatsnamen statt der Zahl angezeigt. Weil Arrays bei 0 anfangen, musste ich `monat - 1` schreiben.
 
-Danach habe ich die restlichen Aufträge umgesetzt. Alle Eingaben verwenden jetzt
-TryParse statt Convert, damit das Programm bei falschen Eingaben nicht abstürzt. Die
-Monatsübersicht zeigt jetzt an, wenn es keine Einträge gibt, nennt die grösste Ausgabe
-und warnt bei einem negativen Kontostand. Beträge werden mit ToString("F2") immer
-mit zwei Kommastellen angezeigt.
+Danach habe ich die restlichen Aufträge umgesetzt. Alle Eingaben verwenden jetzt TryParse statt Convert, damit das Programm bei falschen Eingaben nicht abstürzt. Die Monatsübersicht zeigt jetzt an, wenn es keine Einträge gibt, nennt die grösste Ausgabe und warnt bei einem negativen Kontostand. Beträge werden mit `ToString("F2")` immer mit zwei Kommastellen angezeigt.
 
 ### Kennenlernen
-- [ ] Ich will Methoden kennenlernen
+- [ ] Ich möchte Methoden kennenlernen
 
 ### Nächstes Mal
 - [ ] Eine TryParse-Schleife löschen und ohne Hilfe neu schreiben
@@ -97,13 +76,11 @@ mit zwei Kommastellen angezeigt.
 - [ ] Jahresübersicht mit allen 12 Monaten als neuen Menüpunkt einbauen
 - [ ] Methoden lernen und die TryParse-Schleifen in eine Methode auslagern
 
+---
 
 ## 13.11.2026 – Cisco Networking Basics (Module 2–4)
 ### Zusammenfassung
-Heute habe ich an Cisco Networking Basics (Cybersecurity) gearbeitet. Ich konnte mich
-sehr gut konzentrieren und bin weit gekommen: Ich habe drei Module abgeschlossen. Ich
-habe gelernt, wie man ein Heimnetzwerk einrichtet, und habe den Test gemacht.
-Schwierigkeiten hatte ich mit Kabel- und DSL-Verbindungen.
+Heute habe ich an Cisco Networking Basics (Cybersecurity) gearbeitet. Ich konnte mich sehr gut konzentrieren und bin weit gekommen: Ich habe drei Module abgeschlossen. Ich habe gelernt, wie man ein Heimnetzwerk einrichtet, und habe den Test gemacht. Schwierigkeiten hatte ich mit Kabel- und DSL-Verbindungen.
 
 ### Nächstes Mal
 Diese Arbeitspakete habe ich heute nicht gemacht. Ich mache sie nächstes Mal:
@@ -111,46 +88,43 @@ Diese Arbeitspakete habe ich heute nicht gemacht. Ich mache sie nächstes Mal:
 - [ ] Methoden lernen
 - [ ] Ausgaben nach Kategorien sortieren
 - [ ] Eine TryParse-Schleife löschen und ohne Hilfe neu schreiben
+
 ## Hausaufgaben
 - [x] Daten speichern (in einer Datei)
 
-## *20.11.2026*  Daten in einer Datei speichern
+---
+
+## 20.11.2026 – Daten in einer Datei speichern
 
 ### Zusammenfassung
-Bis jetzt waren alle Einträge weg, wenn ich das Programm beendet habe.
-Heute habe ich eingebaut dass die Einträge in einer Textdatei (daten.txt)
-gespeichert und beim nächsten Start wieder geladen werden.
+Bisher waren alle Einträge nach dem Beenden des Programms weg. Heute habe ich eingebaut, dass die Einträge in einer Textdatei (daten.txt) gespeichert und beim nächsten Start wieder geladen werden.
 
 ### Speichern
-Wenn man bei Option 1 einen Eintrag macht, wird er als neue Zeile in die Datei
-geschrieben. Die Werte sind mit ; getrennt.
+Wenn man bei Option 1 einen Eintrag macht, wird er als neue Zeile in die Datei geschrieben. Die Werte sind mit `;` getrennt.
 
-csharp
+```csharp
 string neueZeile = monat + ";" + nameEinnahme + ";" + einnahme + ";" + nameAusgabe + ";" + ausgabe;
 File.AppendAllText(dateiPfad, neueZeile + Environment.NewLine);
+```
 
-
-AppendAllText hängt die Zeile unten an die Datei an. So bleiben die alten Einträge erhalten.
+`AppendAllText` hängt die Zeile unten an die Datei an. So bleiben die alten Einträge erhalten.
 
 ### Laden
-Beim Start prüft das Programm mit File.Exists, ob die Datei schon existiert.
-Dann liest es alle Zeilen und teilt jede Zeile mit Split(';')` in 5 Teile auf.
-Die Teile werden wieder in die Listen eingefügt.
+Beim Start prüft das Programm mit `File.Exists`, ob die Datei bereits existiert. Dann liest es alle Zeilen und teilt jede Zeile mit `Split(';')` in 5 Teile auf. Die Teile werden wieder in die Listen eingefügt.
 
-csharp
+```csharp
 string[] teile = zeile.Split(';');
 monate.Add(int.Parse(teile[0]));
 einnahmenNamen.Add(teile[1]);
-
+```
 
 ### Schwierigkeiten
-Wenn jemand ein ; im Namen eingibt, geht die Zeile kaputt. Deshalb ersetze ich
-; mit Replace(;, ;,) durch ein Komma.
+Wenn man ein Semikolon im Namen eingibt, wird die Zeile fehlerhaft gespeichert. Deshalb ersetze ich mit `Replace(";", ",")` jedes Semikolon durch ein Komma.
 
 ### Was ich gelernt habe
-- Mit File.AppendAllText etwas in eine Datei schreiben
-- Mit File.ReadAllLines eine Datei lesen
-- Mit Split einen Text in Teile aufteilen
+- Mit `File.AppendAllText` etwas in eine Datei schreiben
+- Mit `File.ReadAllLines` eine Datei lesen
+- Mit `Split` einen Text in Teile aufteilen
 
 ### Nächstes Mal
 - [ ] Einnahme und Ausgabe in zwei getrennte Menüpunkte aufteilen
@@ -161,34 +135,29 @@ Wenn jemand ein ; im Namen eingibt, geht die Zeile kaputt. Deshalb ersetze ich
 *20.11.2026*
 ## Heute
 
-Heute habe ich mich an ein neues Ziel gewendet ich möchte jede Woche so kleine Mini Projekte machen damit ich mehr lerne das was wir lernen und anzuwenden und damit ich auch Ende Jahr eine Grosse Sammlung an Projekten habe. Die READMe.me habe ich auf einem Separaten Repository gemacht die als Mini-Projekte gekennzeichnet ist. Ich verschiebe die Arbeitspakete für nächstes Mal und mache 1 für Hausaufgaben Ich habe mich noch mit Methoden befasst ich habe ein Youtube Video geschaut : https://www.youtube.com/watch?v=IPpEefuFiVM
+Heute habe ich mir ein neues Ziel gesetzt: Ich möchte jede Woche ein kleines Mini-Projekt umsetzen, um das Gelernte anzuwenden und am Jahresende eine grosse Sammlung an Projekten zu haben. Das README habe ich in einem separaten Repository erstellt, das als Mini-Projekte gekennzeichnet ist. Die Arbeitspakete verschiebe ich auf nächstes Mal und mache stattdessen eine Aufgabe als Hausaufgabe. Ausserdem habe ich mich mit Methoden beschäftigt und dazu dieses YouTube-Video angeschaut: https://www.youtube.com/watch?v=IPpEefuFiVM
 
 - [x] Ausgaben nach Kategorien sortieren
 - [x] Eine TryParse-Schleife löschen und ohne Hilfe neu schreiben
 - [x] Einnahme und Ausgabe in zwei getrennte Menüpunkte aufteilen
-- [x] Erstelle Listen für Einnahmen und Ausgaben die jeweils den Monat den Namen und den Betrag speichern.
+- [x] Listen für Einnahmen und Ausgaben erstellt, die jeweils Monat, Name und Betrag speichern
 
 # Hausaufgaben
-- [x] Mein Mini Projekt fertig machen
-
+- [x] Mein Mini-Projekt fertigstellen
 
 # Zusammenfassung
-Mein Zahlenspiel ist jetzt besser. Wenn man etwas Falsches tippt zum Beispiel einen Buchstaben sagt das Programm einfach, dass es keine Zahl ist und stürzt nicht ab. Das Spiel merkt sich wie oft man geraten hat. Am Ende sagt es dir wie viele Versuche du gebraucht hast.
+Mein Zahlenspiel ist jetzt besser. Wenn man etwas Falsches eingibt, zum Beispiel einen Buchstaben, sagt das Programm einfach, dass es keine Zahl ist, und stürzt nicht ab. Das Spiel zählt die Versuche und zeigt am Ende an, wie viele Versuche man gebraucht hat.
 
-# Nächstes Mal 
-
-- [ ] Mein Projekt prüfen und schauen das ich fertig werde.
-      Damit kann ich ein grösseres Mini Projekt starten
-- [ ] Prüfe alle Benutzereingaben mit TryParse damit das Programm bei falschen Eingaben nicht abstürzt.
+# Nächstes Mal
+- [ ] Mein Projekt prüfen und schauen, dass ich fertig werde. Damit kann ich ein grösseres Mini-Projekt starten
+- [ ] Prüfe alle Benutzereingaben mit TryParse, damit das Programm bei falschen Eingaben nicht abstürzt.
 
 ## Zusammenfassung Heute
-Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getrennt mit Monat, Name und Betrag in eigene Listen eingibt. Alle Einträge werden in daten.txt gespeichert und beim Start wieder geladen. Man kann sich den Kontostand oder eine Monatsübersicht anzeigen lassen, und falsche Eingaben muss man wiederholen.
-
+Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getrennt mit Monat, Name und Betrag in eigene Listen eingibt. Alle Einträge werden in `daten.txt` gespeichert und beim Start wieder geladen. Man kann sich den Kontostand oder eine Monatsübersicht anzeigen lassen. Falsche Eingaben muss man wiederholen.
 
 ## Hausaufgabe
-- [x] Neues Mini-Projekt Anfangen
+- [x] Neues Mini-Projekt anfangen
 - [x] Jahr hinzufügen
 
-
 # Zusammenfassung
-Ich habe an meinem Programm die Jahre hinzugefügt also das man eingeben kann wann die Ausgaben oder Einnahmen sind. Als Mini Projekt mache ich ein Hausaufgaben Planer damit ich meine hausaufgaben planen kann weil ich nicht gut im Zeitmanagement bin mit den Prüfungen und Hausaufgaben.
+Ich habe an meinem Programm die Jahre hinzugefügt, sodass man eingeben kann, wann die Ausgaben oder Einnahmen anfallen. Als Mini-Projekt entwickle ich einen Hausaufgabenplaner, damit ich meine Hausaufgaben besser planen kann, weil ich im Zeitmanagement bei Prüfungen und Hausaufgaben noch nicht gut bin.
