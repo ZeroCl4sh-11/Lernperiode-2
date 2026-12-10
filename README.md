@@ -168,8 +168,48 @@ Ich habe an meinem Programm die Jahre hinzugefügt, sodass man eingeben kann, wa
 In dieser heutigen Sitzung habe ich an meinem Hausaufgaben-Planer in C# gearbeitet. Zuerst habe ich eine `while`-Schleife gebaut die nach einem Wochentag fragt. Dabei ist eine Endlosschleife entstanden weil `Console.ReadLine()` nicht in der Schleife stand. Diesen Fehler habe ich gefunden und behoben. Danach habe ich ein Array mit meinen Schulfächern erstellt und es mit einer `for`-Schleife als nummerierte Liste ausgegeben. Zum Schluss kann man eine Nummer eingeben. Ich habe gelernt sie mit `int.Parse()` in eine Zahl umzuwandeln und mit `fächer[nummer - 1]` das richtige Fach aus dem Array zu holen. Am Ende gibt das Programm den Wochentag das Fach und den Auftrag zusammen aus. Jedoch bin ich noch nicht fertig.
 
 ## Nächstes Mal
-- [ ] Mini Projekt :Mehrere Fächer eintragen: Bau eine Schleife, damit man mehrere Hausaufgaben nacheinander eintragen kann, bis man 0    eingibt.
-- [ ] Falsche Eingaben abfangen: Sorg dafür, dass das Programm bei Buchstaben oder zu großen Nummern nicht abstürzt (Tipp: int.TryParse).
+- [ ] Mehrere Fächer eintragen: Nächstes Mal will ich eine Schleife bauen, damit man mehrere Hausaufgaben nacheinander eintragen kann, bis man 0 eingibt.
+- [ ] Falsche Eingaben abfangen: Nächstes Mal will ich dafür sorgen, dass das Programm bei Buchstaben oder zu grossen Nummern nicht abstürzt.
 
 ## Hausaufgaben
-- [ ] Ich möchet mit dem Advent of Code ausprobieren und mindestens ein Auftrag vollständig lösen.
+- [x] Ich möchet mit dem Advent of Code ausprobieren und mindestens ein Auftrag vollständig lösen.
+
+**10.12.2026**
+Zusammenfassung 
+Für den ersten Auftrag habe ich ein Programm kopiert. Es liest Zahlen aus 174.txt, zählt sie mit einem Dictionary und multipliziert die drei häufigsten.
+
+Für den zweiten Auftrag habe ich a und b in der Sortierung getauscht. So findet das Programm die drei seltensten Zahlen.
+Ich habe den Code kopiert doch eine analyse gemacht das ich den code sicher verstehe
+
+## Analyse
+
+
+File.ReadAllLines("174.txt")
+Liest jede Zeile der Datei als Text ein.
+
+int[] numbers = new int[lines.Length]
+Erstellt ein Array für die Zahlen.
+
+numbers[i] = Int32.Parse(lines[i])
+Wandelt jede Zeile in eine Zahl um.
+
+Dictionary<int, int> counts
+Speichert jede Zahl und wie oft sie vorkommt.
+
+if (counts.ContainsKey(number))
+Gibt es die Zahl schon, kommt +1 dazu. Sonst wird sie mit 1 eingetragen.
+
+new List<KeyValuePair<int, int>>(counts)
+Macht aus dem Dictionary eine Liste, damit man sie sortieren kann.
+
+entries.Sort((a, b) => b.Value.CompareTo(a.Value))
+Sortiert von häufig nach selten.
+
+entries[0].Key * entries[1].Key * entries[2].Key
+Multipliziert die ersten drei Zahlen.
+
+Console.WriteLine(result)
+Gibt das Ergebnis aus.
+
+Auftrag 2: a.Value.CompareTo(b.Value) sortiert von selten nach häufig. So werden die drei seltensten Zahlen multipliziert.
+
