@@ -169,7 +169,7 @@ In dieser heutigen Sitzung habe ich an meinem Hausaufgaben-Planer in C# gearbeit
 
 ## Nächstes Mal
 - [ ] Mehrere Fächer eintragen: Nächstes Mal will ich eine Schleife bauen, damit man mehrere Hausaufgaben nacheinander eintragen kann, bis man 0 eingibt.
-- [ ] Falsche Eingaben abfangen: Nächstes Mal will ich dafür sorgen, dass das Programm bei Buchstaben oder zu grossen Nummern nicht abstürzt.
+- [ ] Ich will das man die Zeit eingeben kann wan man zeit hat um den Auftrag zu machen.
 
 ## Hausaufgaben
 - [x] Ich möchet mit dem Advent of Code ausprobieren und mindestens ein Auftrag vollständig lösen.
