@@ -168,8 +168,8 @@ Ich habe an meinem Programm die Jahre hinzugefügt, sodass man eingeben kann, wa
 In dieser heutigen Sitzung habe ich an meinem Hausaufgaben-Planer in C# gearbeitet. Zuerst habe ich eine `while`-Schleife gebaut die nach einem Wochentag fragt. Dabei ist eine Endlosschleife entstanden weil `Console.ReadLine()` nicht in der Schleife stand. Diesen Fehler habe ich gefunden und behoben. Danach habe ich ein Array mit meinen Schulfächern erstellt und es mit einer `for`-Schleife als nummerierte Liste ausgegeben. Zum Schluss kann man eine Nummer eingeben. Ich habe gelernt sie mit `int.Parse()` in eine Zahl umzuwandeln und mit `fächer[nummer - 1]` das richtige Fach aus dem Array zu holen. Am Ende gibt das Programm den Wochentag das Fach und den Auftrag zusammen aus. Jedoch bin ich noch nicht fertig.
 
 ## Nächstes Mal
-- [ ] Mehrere Fächer eintragen: Nächstes Mal will ich eine Schleife bauen, damit man mehrere Hausaufgaben nacheinander eintragen kann, bis man 0 eingibt.
-- [ ] Ich will das man die Zeit eingeben kann wan man zeit hat um den Auftrag zu machen.
+- [x] Mehrere Fächer eintragen: Nächstes Mal will ich eine Schleife bauen, damit man mehrere Hausaufgaben nacheinander eintragen kann, bis man 0 eingibt.
+- [x] Ich will das man die Zeit eingeben kann wan man Zeit hat um den Auftrag zu machen.
 
 ## Hausaufgaben
 - [x] Ich möchet mit dem Advent of Code ausprobieren und mindestens ein Auftrag vollständig lösen.
