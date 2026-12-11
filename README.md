@@ -213,3 +213,22 @@ Gibt das Ergebnis aus.
 
 Auftrag 2: a.Value.CompareTo(b.Value) sortiert von selten nach häufig. So werden die drei seltensten Zahlen multipliziert.
 
+# Zusammenfassung **11.12.2026**
+
+Heute habe ich an meinem Hausaufgaben-Planer weitergearbeitet. Zuerst habe ich eine Schleife eingebaut, damit man mehrere Hausaufgaben nacheinander eintragen kann, bis man 0 eingibt. Danach habe ich eingebaut, dass man bei jedem Auftrag den Tag und die Uhrzeit eingeben kann, an denen man Zeit dafür hat. Gut gelungen ist mir, dass ich meine Ideen selbst geplant und in klare Arbeitspakete aufgeteilt habe. Auch die Liste mit den Wochentagen habe ich fast allein richtig erstellt.
+
+## Hausaufgabe
+
+- [ ] Begrüßung mit Namen: Am Anfang gibt man seinen Namen ein und das Programm begrüßt einen damit.
+- [ ] Nummerierte Liste: Die Hausaufgaben werden am Schluss mit 1), 2), 3) ausgegeben.
+
+## Nächstes Mal
+
+- [ ] Dauer eingeben: Bei jedem Auftrag kann man eingeben, wie viele Minuten man dafür braucht.
+- [ ] Gesamtzeit anzeigen: Am Schluss rechnet das Programm aus, wie lange alle Hausaufgaben zusammen dauern.
+- [ ] Wichtigkeit eintragen: Bei jedem Auftrag kann man eingeben, ob er wichtig oder normal ist.
+- [ ] Anzahl anzeigen: Am Schluss wird angezeigt, wie viele Hausaufgaben man eingetragen hat.
+
+
+
+
