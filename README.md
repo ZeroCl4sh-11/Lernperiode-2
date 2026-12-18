@@ -156,6 +156,9 @@ Mein Zahlenspiel ist jetzt besser. Wenn man etwas Falsches eingibt, zum Beispiel
 Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getrennt mit Monat, Name und Betrag in eigene Listen eingibt. Alle Einträge werden in `daten.txt` gespeichert und beim Start wieder geladen. Man kann sich den Kontostand oder eine Monatsübersicht anzeigen lassen. Falsche Eingaben muss man wiederholen.
 
 
+## Reflexion
+
+Bei meinem Projekt habe ich ein Programm für Einnahmen und Ausgaben programmiert. Man kann damit eintragen, wie viel Geld man bekommt und wofür man es ausgibt, und das Programm rechnet den Kontostand aus. Am Anfang wusste ich noch nicht genau, wie ich das Programm aufbauen soll. Mein erstes Menü hat nach einer Eingabe aufgehört und das Programm ist bei falschen Eingaben abgestürzt. Mit etwas Hilfe konnte ich die Fehler aber beheben und das Programm fertigstellen. Ich habe bei diesem Projekt gelernt, wie man mit Listen mehrere Einträge speichert und den Kontostand und eine Monatsübersicht berechnet. Ausserdem habe ich gelernt, Eingaben mit TryParse zu prüfen und die Daten in einer Datei zu speichern, damit sie beim nächsten Start noch da sind. Ich musste auch selber überlegen, welche Funktionen mein Programm haben soll. Insgesamt bin ich mit meinem Projekt zufrieden, weil ich am Anfang nur ein kleines Menü hatte und am Schluss ein Programm, das Einnahmen und Ausgaben mit Monat und Jahr speichert. Ich habe gemerkt, dass man ein Programm am besten Schritt für Schritt erweitert und jeden Teil testet.
 
 
 
@@ -164,7 +167,7 @@ Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getre
 
 
 
-
+## Neues Mini-Projekt
 
                  
 
@@ -232,15 +235,15 @@ Heute habe ich an meinem Hausaufgaben-Planer weitergearbeitet. Zuerst habe ich e
 
 ## Hausaufgabe
 
-- [ ] Begrüßung mit Namen: Am Anfang gibt man seinen Namen ein und das Programm begrüßt einen damit.
-- [ ] Nummerierte Liste: Die Hausaufgaben werden am Schluss mit 1), 2), 3) ausgegeben.
+- [x] Begrüßung mit Namen: Am Anfang gibt man seinen Namen ein und das Programm begrüßt einen damit.
+- [x] Nummerierte Liste: Die Hausaufgaben werden am Schluss mit 1), 2), 3) ausgegeben.
 
 ## Nächstes Mal
 
-- [ ] Dauer eingeben: Bei jedem Auftrag kann man eingeben, wie viele Minuten man dafür braucht.
-- [ ] Gesamtzeit anzeigen: Am Schluss rechnet das Programm aus, wie lange alle Hausaufgaben zusammen dauern.
-- [ ] Wichtigkeit eintragen: Bei jedem Auftrag kann man eingeben, ob er wichtig oder normal ist.
-- [ ] Anzahl anzeigen: Am Schluss wird angezeigt, wie viele Hausaufgaben man eingetragen hat.
+- [x] Dauer eingeben: Bei jedem Auftrag kann man eingeben, wie viele Minuten man dafür braucht.
+- [x] Gesamtzeit anzeigen: Am Schluss rechnet das Programm aus, wie lange alle Hausaufgaben zusammen dauern.
+- [x] Wichtigkeit eintragen: Bei jedem Auftrag kann man eingeben, ob er wichtig oder normal ist.
+- [x] Anzahl anzeigen: Am Schluss wird angezeigt, wie viele Hausaufgaben man eingetragen hat.
 
 
 # Zusammenfassung **18.12.2026**
