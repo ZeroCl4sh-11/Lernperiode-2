@@ -155,6 +155,19 @@ Mein Zahlenspiel ist jetzt besser. Wenn man etwas Falsches eingibt, zum Beispiel
 ## Zusammenfassung Heute
 Das Programm ist ein Kontostandrechner, bei dem man Einnahmen und Ausgaben getrennt mit Monat, Name und Betrag in eigene Listen eingibt. Alle Einträge werden in `daten.txt` gespeichert und beim Start wieder geladen. Man kann sich den Kontostand oder eine Monatsübersicht anzeigen lassen. Falsche Eingaben muss man wiederholen.
 
+
+
+
+
+
+
+
+
+
+
+
+                 
+
 ## Hausaufgabe
 - [x] Neues Mini-Projekt anfangen
 - [x] Jahr hinzufügen
@@ -230,5 +243,22 @@ Heute habe ich an meinem Hausaufgaben-Planer weitergearbeitet. Zuerst habe ich e
 - [ ] Anzahl anzeigen: Am Schluss wird angezeigt, wie viele Hausaufgaben man eingetragen hat.
 
 
+# Zusammenfassung **18.12.2026**
 
+Heute habe ich meinen Hausaufgaben-Planer fertig gemacht. Zuerst habe ich bei der Begrüssung ein Leerzeichen hinzugefügt, weil sonst „HalloMax“ statt „Hallo Max“ ausgegeben wurde. Danach habe ich die Hausaufgaben und die Arbeitspakete umgesetzt.
 
+Für die nummerierte Liste habe ich eine Variable `zähler` erstellt, die bei 1 anfängt und in der `foreach`-Schleife jedes Mal um 1 grösser wird. Bei jedem Auftrag kann man jetzt eingeben, wie viele Minuten man braucht. Mit `int.TryParse` und einer `while`-Schleife muss man es nochmal versuchen, wenn man keine Zahl eingibt. Die Minuten werden in `gesamtMinuten` zusammengezählt und am Schluss als Gesamtzeit ausgegeben. Die Wichtigkeit („wichtig“ oder „normal“) habe ich gleich geprüft wie die Wochentage. Die Anzahl der Hausaufgaben zeige ich mit `einträge.Count` an.
+
+Ich habe dabei Hilfe bekommen, aber ich habe mir jede neue Zeile angeschaut, damit ich verstehe, was sie macht.
+
+## Was gut gelaufen ist
+Gut gelaufen ist, dass ich heute alle offenen Punkte erledigen konnte und mein Hausaufgaben-Planer jetzt fertig ist. Den Fehler mit dem fehlenden Leerzeichen bei „Hallo“ habe ich selbst bemerkt. Ausserdem habe ich gemerkt, dass die neuen Eingaben gleich funktionieren wie meine Wochentag-Schleife. Die Abfrage für die Wichtigkeit ist zum Beispiel fast gleich aufgebaut. Das hat mir gezeigt, dass ich so eine Schleife immer wieder verwenden kann.
+
+## Was nicht so gut gelaufen ist
+Nicht so gut gelaufen ist, dass ich den neuen Code nicht selbst geschrieben habe, sondern Hilfe bekommen habe. Ich verstehe die Zeilen, aber ich hätte sie noch nicht ganz allein schreiben können. Vor allem beim Zusammenzählen der Minuten mit `gesamtMinuten` musste ich zuerst überlegen, warum die Variable vor der Schleife stehen muss. Nächstes Mal möchte ich mindestens einen Teil zuerst selbst versuchen, bevor ich Hilfe hole.
+
+## Nächstes Mal
+- [ ] Gesamtzeit in Stunden und Minuten anzeigen (z. B. 1 h 30 min)
+- [ ] Wichtige Hausaufgaben am Schluss zuerst anzeigen
+- [ ] Die Hausaufgaben in einer Datei speichern, wie beim Kontostandrechner
+      
